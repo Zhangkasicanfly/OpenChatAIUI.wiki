@@ -1,1 +1,1 @@
-[download](https://github.com/Zhangkasicanfly/OpenChatAIUI)
+你可以下载这个开源AI界面UI让你更高效率的完成任务：[download](https://github.com/Zhangkasicanfly/OpenChatAIUI)如果有什么见解可以提出来或者改一下再次开源给别人！
